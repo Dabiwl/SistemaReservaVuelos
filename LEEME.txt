@@ -1,0 +1,11 @@
+Buenas tardes, este es mi resultado de la prueba para InTouch.
+
+Utilicé Xampp como motor para mi servidor local y para mi base de datos.
+
+Hay un bug que no pude corregir a tiempo, y es que en algunas aerolineas no aparece la opcion
+para seleccionar asientos. Solo se puede en avianca.
+
+para probar el funcionamiento de la misma, puedes probarla reservando un vuelo con
+avianca desde bogota hasta medellin. Desde ahi deberia funcionar todo correctamente.
+
+MUCHAS GRACIAS.

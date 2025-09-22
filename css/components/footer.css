@@ -1,0 +1,7 @@
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px 0;
+    color: var(--text-light);
+    border-top: 1px solid var(--border);
+}

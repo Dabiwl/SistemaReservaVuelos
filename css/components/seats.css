@@ -1,0 +1,343 @@
+/* Seats Selection Styles */
+.seats-selection {
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: var(--shadow);
+}
+
+.seats-header {
+    margin-bottom: 25px;
+}
+
+.seats-header h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: var(--text);
+}
+
+.seats-header p {
+    color: var(--text-light);
+}
+
+/* Aircraft Model */
+.aircraft-model {
+    margin-bottom: 30px;
+}
+
+.aircraft-class {
+    margin-bottom: 30px;
+}
+
+.aircraft-class h3 {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    color: var(--text);
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+}
+
+.seats-map {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.row-number {
+    width: 30px;
+    text-align: center;
+    font-weight: 500;
+    color: var(--text-light);
+}
+
+.seats {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+}
+
+.seat {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: var(--transition);
+    position: relative;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.seat-price {
+    font-size: 0.6rem;
+    position: absolute;
+    bottom: 2px;
+    color: var(--success);
+}
+
+.aisle {
+    width: 30px;
+}
+
+/* Económica */
+.economica-seat {
+    background: #e2e8f0;
+    border: 2px solid #cbd5e0;
+    color: var(--text);
+}
+.economica-seat:hover {
+    background: #cbd5e0;
+    border-color: #a0aec0;
+}
+
+/* Ejecutiva */
+.ejecutiva-seat {
+    background: #bee3f8;
+    border: 2px solid #90cdf4;
+    color: var(--text);
+}
+.ejecutiva-seat:hover {
+    background: #90cdf4;
+    border-color: #63b3ed;
+}
+
+/* Primera clase */
+.primera-seat {
+    background: #fed7d7;
+    border: 2px solid #feb2b2;
+    color: var(--text);
+}
+.primera-seat:hover {
+    background: #feb2b2;
+    border-color: #fc8181;
+}
+
+
+/* Seat Types */
+.economy-seat {
+    background: #e2e8f0;
+    border: 2px solid #cbd5e0;
+    color: var(--text);
+}
+
+.economy-seat:hover {
+    background: #cbd5e0;
+    border-color: #a0aec0;
+}
+
+.exit-row-seat {
+    background: #fed7d7;
+    border: 2px solid #feb2b2;
+    color: var(--text);
+}
+
+.exit-row-seat:hover {
+    background: #feb2b2;
+    border-color: #fc8181;
+}
+
+.business-class-seat {
+    background: #bee3f8;
+    border: 2px solid #90cdf4;
+    color: var(--text);
+}
+
+.business-class-seat:hover {
+    background: #90cdf4;
+    border-color: #63b3ed;
+}
+
+.first-class-seat {
+    background: #fed7d7;
+    border: 2px solid #feb2b2;
+    color: var(--text);
+}
+
+.first-class-seat:hover {
+    background: #feb2b2;
+    border-color: #fc8181;
+}
+
+.occupied {
+    background: #a0aec0;
+    border-color: #718096;
+    color: white;
+    cursor: not-allowed;
+}
+
+.selected {
+    background: var(--primary);
+    border-color: var(--primary-dark);
+    color: white;
+}
+
+/* Passenger Selection */
+.passenger-selection {
+    margin-bottom: 25px;
+    padding: 20px;
+    background: #f8fafc;
+    border-radius: 8px;
+}
+
+.passenger-selection h3 {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    color: var(--text);
+}
+
+.passenger-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.passenger-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+    background: white;
+    border: 2px solid var(--border);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.passenger-btn.active {
+    border-color: var(--primary);
+    background: var(--accent);
+}
+
+.passenger-btn:hover {
+    border-color: var(--primary);
+}
+
+.selected-seat {
+    font-size: 0.9rem;
+    color: var(--text-light);
+    margin-top: 5px;
+}
+
+.passenger-btn.active .selected-seat {
+    color: var(--primary);
+    font-weight: 500;
+}
+
+/* Seats Legend */
+.seats-legend {
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #f8fafc;
+    border-radius: 8px;
+}
+
+.seats-legend h4 {
+    font-size: 1rem;
+    margin-bottom: 15px;
+    color: var(--text);
+}
+
+.legend-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.seat-sample {
+    width: 20px;
+    height: 20px;
+    border-radius: 4px;
+    border: 2px solid;
+}
+
+/* Seats Actions */
+.seats-actions {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Passenger seats in summary */
+.passenger-seats {
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.passenger-seats h4 {
+    font-size: 1rem;
+    margin-bottom: 10px;
+    color: var(--text);
+}
+
+.selected-seats {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.passenger-seat {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+}
+
+.passenger-seat span:first-child {
+    color: var(--text-light);
+}
+
+.seat-number {
+    font-weight: 500;
+    color: var(--primary);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .seats {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .passenger-buttons {
+        flex-direction: column;
+    }
+    
+    .legend-items {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .seat {
+        width: 40px;
+        height: 40px;
+        font-size: 0.7rem;
+    }
+    
+    .seat-price {
+        font-size: 0.5rem;
+    }
+    
+    .seats-actions {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .seats-actions button {
+        width: 100%;
+    }
+}
+
